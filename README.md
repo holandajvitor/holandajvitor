@@ -31,53 +31,47 @@
 <table align="center">
   <tr>
     <td align="right"><b>Language</b></td>
-    <td><img src="https://skillicons.dev/icons?i=ts" alt="TypeScript" /></td>
+    <td><img height="28" src="https://skillicons.dev/icons?i=ts" alt="TypeScript" /></td>
   </tr>
   <tr>
     <td align="right"><b>Frontend</b></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,styledcomponents" alt="React, Next.js, Vite, Tailwind CSS, styled-components" />
-      <br /><sub>React Query · Radix UI</sub>
+      <img height="28" src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,styledcomponents" alt="React, Next.js, Vite, Tailwind CSS, styled-components" /> &nbsp;<sub>React Query · Radix UI</sub>
     </td>
   </tr>
   <tr>
     <td align="right"><b>Backend</b></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=nodejs,express" alt="Node.js, Express" />
-      <br /><sub>REST APIs · Zod · Socket.IO</sub>
+      <img height="28" src="https://skillicons.dev/icons?i=nodejs,express" alt="Node.js, Express" /> &nbsp;<sub>REST APIs · Zod · Socket.IO</sub>
     </td>
   </tr>
   <tr>
     <td align="right"><b>Databases</b></td>
-    <td><img src="https://skillicons.dev/icons?i=postgres,mongodb,prisma" alt="PostgreSQL, MongoDB, Prisma" /></td>
+    <td><img height="28" src="https://skillicons.dev/icons?i=postgres,mongodb,prisma" alt="PostgreSQL, MongoDB, Prisma" /></td>
   </tr>
   <tr>
     <td align="right"><b>Testing</b></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=vitest,jest" alt="Vitest, Jest" />
-      <br /><sub>Playwright · Testcontainers · Supertest</sub>
+      <img height="28" src="https://skillicons.dev/icons?i=vitest,jest" alt="Vitest, Jest" /> &nbsp;<sub>Playwright · Testcontainers · Supertest</sub>
     </td>
   </tr>
   <tr>
     <td align="right"><b>DevOps &amp; Cloud</b></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=docker,githubactions,aws,cloudflare" alt="Docker, GitHub Actions, AWS, Cloudflare" />
-      <br /><sub>CI/CD with GitHub Actions · Render · MongoDB Atlas</sub>
+      <img height="28" src="https://skillicons.dev/icons?i=docker,githubactions,aws,cloudflare" alt="Docker, GitHub Actions, AWS, Cloudflare" /> &nbsp;<sub>CI/CD with GitHub Actions · Render · MongoDB Atlas</sub>
     </td>
   </tr>
   <tr>
     <td align="right"><b>Tooling</b></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=git,pnpm" alt="Git, pnpm" />
-      <br /><sub>pnpm + Turborepo monorepos</sub>
+      <img height="28" src="https://skillicons.dev/icons?i=git,pnpm" alt="Git, pnpm" /> &nbsp;<sub>pnpm + Turborepo monorepos</sub>
     </td>
   </tr>
   <tr>
     <td align="right"><b>AI</b></td>
     <td>
-      <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code" />
-      <img src="https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="Model Context Protocol" />
-      <br /><sub>Experience orchestrating AI agents: subagents, parallel sessions, MCP servers and custom skills</sub>
+      <img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude Code" />
+      <img src="https://img.shields.io/badge/MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white" alt="Model Context Protocol" /> &nbsp;<sub>Experience orchestrating AI agents: subagents, parallel sessions, MCP servers and custom skills</sub>
     </td>
   </tr>
 </table>
