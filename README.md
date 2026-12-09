@@ -31,47 +31,74 @@
 <table align="center">
   <tr>
     <td align="right"><b>Language</b></td>
-    <td><img height="28" src="https://skillicons.dev/icons?i=ts" alt="TypeScript" /></td>
+    <td>
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+    </td>
   </tr>
   <tr>
     <td align="right"><b>Frontend</b></td>
     <td>
-      <img height="28" src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,styledcomponents" alt="React, Next.js, Vite, Tailwind CSS, styled-components" /> &nbsp;<sub>React Query · Radix UI</sub>
+      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+      <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
+      <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+      <img src="https://img.shields.io/badge/styled--components-DB7093?style=flat-square&logo=styledcomponents&logoColor=white" alt="styled-components" />
+      <img src="https://img.shields.io/badge/React_Query-FF4154?style=flat-square&logo=reactquery&logoColor=white" alt="React Query" />
+      <img src="https://img.shields.io/badge/Radix_UI-161618?style=flat-square&logo=radixui&logoColor=white" alt="Radix UI" />
     </td>
   </tr>
   <tr>
     <td align="right"><b>Backend</b></td>
     <td>
-      <img height="28" src="https://skillicons.dev/icons?i=nodejs,express" alt="Node.js, Express" /> &nbsp;<sub>REST APIs · Zod · Socket.IO</sub>
+      <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+      <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express" />
+      <img src="https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white" alt="Zod" />
+      <img src="https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white" alt="Socket.IO" />
     </td>
   </tr>
   <tr>
     <td align="right"><b>Databases</b></td>
-    <td><img height="28" src="https://skillicons.dev/icons?i=postgres,mongodb,prisma" alt="PostgreSQL, MongoDB, Prisma" /></td>
+    <td>
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+      <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+      <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" alt="Prisma" />
+    </td>
   </tr>
   <tr>
     <td align="right"><b>Testing</b></td>
     <td>
-      <img height="28" src="https://skillicons.dev/icons?i=vitest,jest" alt="Vitest, Jest" /> &nbsp;<sub>Playwright · Testcontainers · Supertest</sub>
+      <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest" />
+      <img src="https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white" alt="Jest" />
+      <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" alt="Playwright" />
+      <img src="https://img.shields.io/badge/Testcontainers-291A3F?style=flat-square" alt="Testcontainers" />
+      <img src="https://img.shields.io/badge/Supertest-3A3A3A?style=flat-square" alt="Supertest" />
     </td>
   </tr>
   <tr>
     <td align="right"><b>DevOps &amp; Cloud</b></td>
     <td>
-      <img height="28" src="https://skillicons.dev/icons?i=docker,githubactions,aws,cloudflare" alt="Docker, GitHub Actions, AWS, Cloudflare" /> &nbsp;<sub>CI/CD with GitHub Actions · Render · MongoDB Atlas</sub>
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+      <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+      <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square" alt="AWS" />
+      <img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare" />
+      <img src="https://img.shields.io/badge/Render-000000?style=flat-square&logo=render&logoColor=white" alt="Render" />
+      <img src="https://img.shields.io/badge/MongoDB_Atlas-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB Atlas" />
     </td>
   </tr>
   <tr>
     <td align="right"><b>Tooling</b></td>
     <td>
-      <img height="28" src="https://skillicons.dev/icons?i=git,pnpm" alt="Git, pnpm" /> &nbsp;<sub>pnpm + Turborepo monorepos</sub>
+      <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+      <img src="https://img.shields.io/badge/pnpm-F69220?style=flat-square&logo=pnpm&logoColor=white" alt="pnpm" />
+      <img src="https://img.shields.io/badge/Turborepo-EF4444?style=flat-square&logo=turborepo&logoColor=white" alt="Turborepo" />
     </td>
   </tr>
   <tr>
     <td align="right"><b>AI</b></td>
     <td>
       <img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude Code" />
-      <img src="https://img.shields.io/badge/MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white" alt="Model Context Protocol" /> &nbsp;<sub>Experience orchestrating AI agents: subagents, parallel sessions, MCP servers and custom skills</sub>
+      <img src="https://img.shields.io/badge/MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white" alt="Model Context Protocol" />
+      <br /><sub>Experience orchestrating AI agents: subagents, parallel sessions, MCP servers and custom skills</sub>
     </td>
   </tr>
 </table>
